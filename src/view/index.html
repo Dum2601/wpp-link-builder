@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="utils/reset.css">
+    <link rel="stylesheet" href="style.css">
+
+    <title>WPP Link Generator</title>
+</head>
+
+<body>
+    <header class="header">
+        <h1 class="principal-title">
+            Link Generator
+        </h1>
+    </header>
+
+    <main class="main">
+
+        <form action="/generate" method="POST" class="wpp-link">
+
+            <label for="wpp-number">
+                WhatsApp Number
+            </label>
+
+            <input
+                type="tel"
+                name="num"
+                id="wpp-number"
+                placeholder="5571999999999"
+                required
+            >
+
+            <label for="wpp-message">
+                Message for the number
+            </label>
+
+            <textarea
+                name="text"
+                id="wpp-message"
+                placeholder="Digite sua mensagem..."
+            ></textarea>
+
+            <button type="submit">
+                Generate Link
+            </button>
+
+        </form>
+
+    </main>
+</body>
+</html>
