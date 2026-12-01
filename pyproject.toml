@@ -1,0 +1,19 @@
+[project]
+name = "link-para-numero-wpp"
+version = "0.1.0"
+description = ""
+authors = [
+    {name = "Dum2601",email = "doug_b_souza@hotmail.com"}
+]
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi (>=0.165.0,<0.166.0)",
+    "uvicorn (>=0.55.0,<0.56.0)",
+    "python-multipart (>=0.0.34,<0.0.35)"
+]
+
+
+[build-system]
+requires = ["poetry-core>=2.0.0,<3.0.0"]
+build-backend = "poetry.core.masonry.api"
