@@ -1,4 +1,5 @@
-<en/pt-br>
+**<en/pt-br>**
+
 # WhatsApp Link Generator
 
 A simple and practical application for generating personalized WhatsApp links with pre-filled messages. It allows users to create links that redirect directly to a conversation with the desired phone number, with the message already filled in.
