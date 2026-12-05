@@ -1,5 +1,7 @@
 # WhatsApp Link Generator
 
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/cf42bb3f-10e5-404a-9f24-76a264658a7b" />
+
 **A simple web application for generating personalized WhatsApp links with pre-filled messages.**
 
 [English](#english) | [Português](#português)
@@ -74,8 +76,11 @@ http://127.0.0.1:8000
 ### How to use
 
 1. Enter the recipient's phone number.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/6c3fa0d9-df3d-443f-bc39-f9fcd73d0ab1" />
 2. Enter the message you want to include.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/adbaa7fb-f8ae-4269-9a96-70be97d6966f" />
 3. Click **Generate Link**.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/5b99e62d-4b28-42d8-a26f-16ebc38d0179" />
 4. Copy the generated link or click **Open WhatsApp** to access the conversation.
 
 **Phone number format**
@@ -186,8 +191,11 @@ http://127.0.0.1:8000
 ### Como utilizar
 
 1. Informe o número de telefone do destinatário.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/6c3fa0d9-df3d-443f-bc39-f9fcd73d0ab1" />
 2. Digite a mensagem que deseja incluir no link.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/adbaa7fb-f8ae-4269-9a96-70be97d6966f" />
 3. Clique em **Generate Link**.
+<img width="1861" height="986" alt="image" src="https://github.com/user-attachments/assets/5b99e62d-4b28-42d8-a26f-16ebc38d0179" />
 4. Copie o link gerado ou clique em **Open WhatsApp** para acessar a conversa.
 
 **Formato do número de telefone**
