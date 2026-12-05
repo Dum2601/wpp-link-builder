@@ -46,7 +46,7 @@ Before getting started, make sure you have installed:
 1. Clone the repository:
 
    ```bash
-   git clone https://github.com/Dum2601/wpp_link-generator-MVP.git
+   git clone https://github.com/Dum2601/wpp-link-builder.git
    ```
 
 2. Navigate to the project directory
@@ -158,7 +158,7 @@ Antes de começar, certifique-se de ter instalado:
 1. Clone o repositório:
 
    ```bash
-   git clone https://github.com/Dum2601/wpp_link-generator-MVP.git
+   git clone https://github.com/Dum2601/wpp-link-builder.git
    ```
 
 2. Acesse o diretório do projeto
