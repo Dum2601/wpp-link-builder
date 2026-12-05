@@ -5,8 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-    <link rel="stylesheet" href="utils/reset.css">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="/static/utils/reset.css">
+    <link rel="stylesheet" href="/static/style.css">
 
     <title>WPP Link Generator</title>
 </head>
@@ -49,6 +49,31 @@
             </button>
 
         </form>
+
+        {% if link %}
+        <section class="result">
+
+            <label for="generated-link">
+                Generated Link
+            </label>
+
+            <input
+                type="url"
+                id="generated-link"
+                value="{{ link }}"
+                readonly
+            >
+
+            <a
+                href="{{ link }}"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                Open WhatsApp
+            </a>
+
+        </section>
+        {% endif %}
 
     </main>
 </body>
