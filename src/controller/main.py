@@ -2,7 +2,6 @@
 from fastapi import FastAPI, Form, Request
 from fastapi.templating import Jinja2Templates
 from fastapi.staticfiles import StaticFiles
-
 from src.model.text_std import format_text
 
 app = FastAPI()
