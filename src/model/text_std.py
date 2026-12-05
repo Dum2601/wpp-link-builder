@@ -1,4 +1,4 @@
-from src.controller.url_char import url_characters
+from src.model.url_char import url_characters
 
 
 def spaces_n_formaters(text: str) -> str:
